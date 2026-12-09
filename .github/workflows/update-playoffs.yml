@@ -1,0 +1,41 @@
+name: Generate and Commit NFL Playoff Picture JSON
+
+on:
+  schedule:
+    # Führt das Skript Dienstag & Freitag um 06:00 UTC aus
+    - cron: '0 6 * * 2,5'
+  workflow_dispatch: # Erlaubt manuelles Ausführen im GitHub Actions Tab
+
+permissions:
+  contents: write
+
+jobs:
+  build-and-update:
+    runs-on: ubuntu-latest
+
+    steps:
+    - name: Repository auschecken
+      uses: actions/checkout@v4
+
+    - name: .NET SDK einrichten
+      uses: actions/setup-dotnet@v4
+      with:
+        dotnet-version: '8.0.x' # Je nach .NET Version deines Projektes
+
+    - name: C# Skript ausführen
+      run: dotnet run --project src/MyProject.Console/MyProject.Console.csproj
+
+    - name: Git Konfigurieren und JSON committen & pushen
+      run: |
+        git config --global user.name "github-actions[bot]"
+        git config --global user.email "github-actions[bot]@users.noreply.github.com"
+        
+        git add src/MyProject.Console/wwwroot/data/output.json
+        
+        # Nur committen, wenn sich die Datei geändert hat
+        if git diff --staged --quiet; then
+          echo "Keine Änderungen in output.json festgestellt."
+        else
+          git commit -m "chore: update playoff picture json via espn api [skip ci]"
+          git push
+        fi
