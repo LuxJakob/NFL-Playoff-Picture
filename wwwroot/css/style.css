@@ -10,12 +10,15 @@ body {
     display: flex;
     justify-content: center;
     align-items: center;
-    min-height: 80vh;
+    min-height: 90vh;
     margin: 0;
+    padding: 2rem 1rem;
 }
 
 .menu-container {
     text-align: center;
+    max-width: 420px;
+    width: 100%;
 }
 
 .menu-links {
@@ -41,31 +44,56 @@ body {
         background-color: #374151;
     }
 
-/* Table Page Header */
+.hero-graphic {
+    margin-top: 2rem;
+    width: 100%;
+    max-width: 360px;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Table Page Background & Header */
+.table-page {
+    background-image: linear-gradient(rgba(15, 23, 42, 0.65), rgba(15, 23, 42, 0.65)), url('../images/background.png');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    min-height: 100vh;
+}
+
 .page-header {
     max-width: 400px;
     margin-bottom: 1rem;
+    color: #ffffff;
 }
 
     .page-header h1 {
         margin: 0.5rem 0 0 0;
         font-size: 1.6rem;
+        text-shadow: 0 2px 4px rgba(0, 0, 0, 0.6);
     }
 
 .back-link {
     text-decoration: none;
-    color: #4b5563;
+    color: #e5e7eb;
     font-size: 0.9rem;
     font-weight: 600;
 }
+
+    .back-link:hover {
+        color: #ffffff;
+    }
 
 /* Standings Table */
 table {
     border-collapse: collapse;
     width: 100%;
     max-width: 400px;
-    background-color: #ffffff;
-    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    background-color: rgba(255, 255, 255, 0.95);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+    border-radius: 8px;
+    overflow: hidden;
 }
 
 th, td {
@@ -82,8 +110,21 @@ th {
     letter-spacing: 0.05em;
 }
 
+.th-conf {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.conf-logo-sm {
+    height: 24px;
+    width: auto;
+    object-fit: contain;
+}
+
 tbody tr:nth-child(even) {
-    background-color: #f3f4f6;
+    background-color: rgba(243, 244, 246, 0.9);
 }
 
 /* Fat playoff cutoff border between seed 7 and seed 8 */

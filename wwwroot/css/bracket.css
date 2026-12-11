@@ -77,14 +77,20 @@ body {
 }
 
 .conf-banner {
-    font-size: 1.5rem;
-    font-weight: 900;
-    letter-spacing: 0.15em;
-    text-align: center;
-    padding: 0.35rem 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.45rem 1rem;
     background: rgba(0, 0, 0, 0.3);
     border: 2px solid rgba(255, 255, 255, 0.6);
     border-radius: 6px;
+}
+
+.conf-banner-logo {
+    height: 44px;
+    width: auto;
+    object-fit: contain;
+    filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.5));
 }
 
 /* Rounds Columns: Left-to-Right for AFC, Right-to-Left (mirrored) for NFC */

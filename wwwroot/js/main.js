@@ -12,20 +12,29 @@ document.addEventListener('DOMContentLoaded', () => {
                 .filter(t => t.conferenceName === 'American Football Conference')
                 .sort((a, b) => a.playoffseed - b.playoffseed);
 
-            const tbody = document.getElementById('standings-body');
-            const rowCount = Math.max(nfc.length, afc.length);
+            // Populate table.html if present
+            renderStandingsTable(nfc, afc);
 
-            for (let i = 0; i < rowCount; i++) {
-                const tr = document.createElement('tr');
-
-                tr.appendChild(createTeamCell(nfc[i]));
-                tr.appendChild(createTeamCell(afc[i]));
-
-                tbody.appendChild(tr);
-            }
+            // Populate bracket.html if present
+            renderPlayoffBracket('nfc', nfc);
+            renderPlayoffBracket('afc', afc);
         })
         .catch(err => console.error('Failed to load standings.json:', err));
 });
+
+function renderStandingsTable(nfc, afc) {
+    const tbody = document.getElementById('standings-body');
+    if (!tbody) return;
+
+    const rowCount = Math.max(nfc.length, afc.length);
+
+    for (let i = 0; i < rowCount; i++) {
+        const tr = document.createElement('tr');
+        tr.appendChild(createTeamCell(nfc[i]));
+        tr.appendChild(createTeamCell(afc[i]));
+        tbody.appendChild(tr);
+    }
+}
 
 function createTeamCell(team) {
     const td = document.createElement('td');
@@ -49,4 +58,28 @@ function createTeamCell(team) {
     td.appendChild(wrapper);
 
     return td;
+}
+
+function renderPlayoffBracket(confPrefix, sortedTeams) {
+    // Seeds 1 through 7 make the playoffs
+    for (let seed = 1; seed <= 7; seed++) {
+        const slot = document.getElementById(`${confPrefix}-seed-${seed}`);
+        const team = sortedTeams.find(t => t.playoffseed === seed);
+        if (!slot || !team) continue;
+
+        const seedTag = document.createElement('span');
+        seedTag.className = 'slot-seed';
+        seedTag.textContent = `#${team.playoffseed}`;
+
+        const img = document.createElement('img');
+        img.src = `images/logos/${team.abbreviation.toLowerCase()}.png`;
+        img.alt = team.displayName;
+        img.title = `#${team.playoffseed} ${team.displayName}`;
+
+        // Seed #1 already displays "#1" next to its bye box
+        if (seed !== 1) {
+            slot.appendChild(seedTag);
+        }
+        slot.appendChild(img);
+    }
 }

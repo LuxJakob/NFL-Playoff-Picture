@@ -6,7 +6,7 @@
     <title>NFL Playoff Standings Table</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
+<body class="table-page">
     <header class="page-header">
         <a href="index.html" class="back-link">← Back</a>
         <h1>NFL Playoff Seedings</h1>
@@ -15,8 +15,18 @@
     <table>
         <thead>
             <tr>
-                <th>NFC</th>
-                <th>AFC</th>
+                <th>
+                    <div class="th-conf">
+                        <img src="images/nfc.svg.png" alt="NFC" class="conf-logo-sm">
+                        <span>NFC</span>
+                    </div>
+                </th>
+                <th>
+                    <div class="th-conf">
+                        <img src="images/afc.svg.png" alt="AFC" class="conf-logo-sm">
+                        <span>AFC</span>
+                    </div>
+                </th>
             </tr>
         </thead>
         <tbody id="standings-body">
