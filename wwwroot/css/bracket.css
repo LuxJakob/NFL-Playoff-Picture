@@ -214,8 +214,12 @@ body {
 }
 
 .sb-trophy {
-    font-size: 2.5rem;
+    font-size: 2.8rem;
     line-height: 1;
+    filter: grayscale(100%) brightness(1.9) contrast(1.45) 
+            drop-shadow(0 -1px 1px rgba(255, 255, 255, 0.85)) 
+            drop-shadow(0 0 8px rgba(226, 232, 240, 0.55)) 
+            drop-shadow(0 4px 6px rgba(0, 0, 0, 0.7));
 }
 
 .sb-title {
