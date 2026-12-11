@@ -1,41 +1,71 @@
-name: Generate and Commit NFL Playoff Picture JSON
+name: Update Playoff Data & Deploy Pages
 
 on:
   schedule:
-    # Führt das Skript Dienstag & Freitag um 06:00 UTC aus
-    - cron: '0 6 * * 2,5'
-  workflow_dispatch: # Erlaubt manuelles Ausführen im GitHub Actions Tab
+    # 04:30 UTC = 05:30 CET (Winter German Time)
+    - cron: '30 4 * * *'
+  push:
+    branches:
+      - main
+    paths:
+      - 'wwwroot/**'
+      - '.github/workflows/update-playoffs.yml'
+  workflow_dispatch:
 
 permissions:
   contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
 
 jobs:
-  build-and-update:
+  update-data:
     runs-on: ubuntu-latest
-
     steps:
-    - name: Repository auschecken
-      uses: actions/checkout@v4
+      - name: Checkout repository
+        uses: actions/checkout@v7
 
-    - name: .NET SDK einrichten
-      uses: actions/setup-dotnet@v4
-      with:
-        dotnet-version: '8.0.x' # Je nach .NET Version deines Projektes
+      - name: Setup .NET
+        uses: actions/setup-dotnet@v6
+        with:
+          dotnet-version: '10.x.x'
 
-    - name: C# Skript ausführen
-      run: dotnet run --project src/MyProject.Console/MyProject.Console.csproj
+      - name: Run ConsoleApp
+        run: dotnet run --project NFL-Playoff-Picture.ConsoleApp/NFL-Playoff-Picture.ConsoleApp.csproj
 
-    - name: Git Konfigurieren und JSON committen & pushen
-      run: |
-        git config --global user.name "github-actions[bot]"
-        git config --global user.email "github-actions[bot]@users.noreply.github.com"
-        
-        git add src/MyProject.Console/wwwroot/data/output.json
-        
-        # Nur committen, wenn sich die Datei geändert hat
-        if git diff --staged --quiet; then
-          echo "Keine Änderungen in output.json festgestellt."
-        else
-          git commit -m "chore: update playoff picture json via espn api [skip ci]"
-          git push
-        fi
+      - name: Commit and push updated JSON files
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "github-actions[bot]@users.noreply.github.com"
+          git add wwwroot/data/espn_dump.json wwwroot/data/standings.json
+          if git diff --staged --quiet; then
+            echo "No changes to JSON files."
+          else
+            git commit -m "chore: update NFL standings data"
+            git push
+          fi
+
+  deploy-pages:
+    needs: update-data
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout latest commit
+        uses: actions/checkout@v7
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v6
+
+      - name: Upload wwwroot artifact
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: 'wwwroot'
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5
