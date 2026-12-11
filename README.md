@@ -1,2 +1,5 @@
-# NFL-Playoff-Picture
-Daily updated playoff picture of current seeds
+﻿# 🏈 NFL Playoff Picture 🏈
+
+Automatically updated NFL playoff standings powered by .NET10 and GitHub Actions.
+
+👉 **Live Site:** https://luxjakob.github.io/NFL-Playoff-Picture/

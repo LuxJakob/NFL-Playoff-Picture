@@ -8,15 +8,15 @@ body {
 table {
     border-collapse: collapse;
     width: 100%;
-    max-width: 750px;
+    max-width: 400px;
     background-color: #ffffff;
     box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
 }
 
 th, td {
     border: 1px solid #d1d5db;
-    padding: 10px 14px;
-    text-align: left;
+    padding: 8px 14px;
+    text-align: center;
     width: 50%;
 }
 
@@ -29,4 +29,23 @@ th {
 
 tbody tr:nth-child(even) {
     background-color: #f3f4f6;
+}
+
+.team-cell {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+}
+
+.seed {
+    font-weight: 700;
+    min-width: 24px;
+    text-align: right;
+}
+
+.team-logo {
+    width: 36px;
+    height: 36px;
+    object-fit: contain;
 }

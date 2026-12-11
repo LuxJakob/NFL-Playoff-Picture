@@ -4,7 +4,6 @@ document.addEventListener('DOMContentLoaded', () => {
         .then(data => {
             const teams = data.teams || [];
 
-            // Filter by conference and sort ascending by playoffseed (1 on top)
             const nfc = teams
                 .filter(t => t.conferenceName === 'National Football Conference')
                 .sort((a, b) => a.playoffseed - b.playoffseed);
@@ -19,20 +18,35 @@ document.addEventListener('DOMContentLoaded', () => {
             for (let i = 0; i < rowCount; i++) {
                 const tr = document.createElement('tr');
 
-                const nfcCell = document.createElement('td');
-                if (nfc[i]) {
-                    nfcCell.textContent = `${nfc[i].playoffseed}. ${nfc[i].displayName} (${nfc[i].abbreviation})`;
-                }
+                tr.appendChild(createTeamCell(nfc[i]));
+                tr.appendChild(createTeamCell(afc[i]));
 
-                const afcCell = document.createElement('td');
-                if (afc[i]) {
-                    afcCell.textContent = `${afc[i].playoffseed}. ${afc[i].displayName} (${afc[i].abbreviation})`;
-                }
-
-                tr.appendChild(nfcCell);
-                tr.appendChild(afcCell);
                 tbody.appendChild(tr);
             }
         })
         .catch(err => console.error('Failed to load standings.json:', err));
 });
+
+function createTeamCell(team) {
+    const td = document.createElement('td');
+    if (!team) return td;
+
+    const wrapper = document.createElement('div');
+    wrapper.className = 'team-cell';
+
+    const seedSpan = document.createElement('span');
+    seedSpan.className = 'seed';
+    seedSpan.textContent = `${team.playoffseed}.`;
+
+    const logoImg = document.createElement('img');
+    logoImg.className = 'team-logo';
+    logoImg.src = `images/logos/${team.abbreviation.toLowerCase()}.png`;
+    logoImg.alt = team.displayName;
+    logoImg.title = team.displayName;
+
+    wrapper.appendChild(seedSpan);
+    wrapper.appendChild(logoImg);
+    td.appendChild(wrapper);
+
+    return td;
+}
