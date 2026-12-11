@@ -1,0 +1,167 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NFL Playoff Picture</title>
+    <link rel="stylesheet" href="css/bracket.css">
+</head>
+<body>
+    <div class="bracket-wrapper">
+        <header class="bracket-header">
+            <a href="index.html" class="back-btn">← Menu</a>
+            <h1>NFL PLAYOFFS</h1>
+            <span class="spacer"></span>
+        </header>
+
+        <main class="bracket-board">
+            <!-- AFC SIDE (RED / LEFT) -->
+            <section class="conference afc">
+                <div class="conf-banner">AFC</div>
+
+                <div class="rounds-container">
+                    <!-- Wild Card -->
+                    <div class="round-col">
+                        <div class="round-label">Wild Card</div>
+
+                        <div class="matchup">
+                            <div class="slot" id="afc-seed-2"></div>
+                            <div class="vs-badge">VS.</div>
+                            <div class="slot" id="afc-seed-7"></div>
+                        </div>
+
+                        <div class="matchup">
+                            <div class="slot" id="afc-seed-3"></div>
+                            <div class="vs-badge">VS.</div>
+                            <div class="slot" id="afc-seed-6"></div>
+                        </div>
+
+                        <div class="matchup">
+                            <div class="slot" id="afc-seed-4"></div>
+                            <div class="vs-badge">VS.</div>
+                            <div class="slot" id="afc-seed-5"></div>
+                        </div>
+                    </div>
+
+                    <!-- Divisional -->
+                    <div class="round-col">
+                        <div class="round-label">Divisional</div>
+
+                        <div class="matchup">
+                            <div class="slot empty" id="afc-div-1" data-placeholder="#1 Seed"></div>
+                            <div class="vs-badge">VS.</div>
+                            <div class="slot empty" id="afc-div-2"></div>
+                        </div>
+
+                        <div class="matchup">
+                            <div class="slot empty" id="afc-div-3"></div>
+                            <div class="vs-badge">VS.</div>
+                            <div class="slot empty" id="afc-div-4"></div>
+                        </div>
+                    </div>
+
+                    <!-- AFC Championship -->
+                    <div class="round-col">
+                        <div class="round-label">AFC Champ</div>
+
+                        <div class="matchup">
+                            <div class="slot empty" id="afc-champ-1"></div>
+                            <div class="vs-badge">VS.</div>
+                            <div class="slot empty" id="afc-champ-2"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 1st Round Bye -->
+                <div class="bye-section">
+                    <div class="bye-title">1ST ROUND BYE</div>
+                    <div class="bye-box">
+                        <span class="bye-seed">#1</span>
+                        <div class="slot" id="afc-seed-1"></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SUPER BOWL (CENTER) -->
+            <section class="superbowl-col">
+                <div class="sb-trophy">🏆</div>
+                <div class="sb-title">SUPER BOWL</div>
+                <div class="sb-matchup">
+                    <div class="slot empty sb-slot" id="sb-afc" data-placeholder="AFC"></div>
+                    <div class="vs-badge">VS.</div>
+                    <div class="slot empty sb-slot" id="sb-nfc" data-placeholder="NFC"></div>
+                </div>
+            </section>
+
+            <!-- NFC SIDE (BLUE / RIGHT) -->
+            <section class="conference nfc">
+                <div class="conf-banner">NFC</div>
+
+                <div class="rounds-container">
+                    <!-- Wild Card -->
+                    <div class="round-col">
+                        <div class="round-label">Wild Card</div>
+
+                        <div class="matchup">
+                            <div class="slot" id="nfc-seed-2"></div>
+                            <div class="vs-badge">VS.</div>
+                            <div class="slot" id="nfc-seed-7"></div>
+                        </div>
+
+                        <div class="matchup">
+                            <div class="slot" id="nfc-seed-3"></div>
+                            <div class="vs-badge">VS.</div>
+                            <div class="slot" id="nfc-seed-6"></div>
+                        </div>
+
+                        <div class="matchup">
+                            <div class="slot" id="nfc-seed-4"></div>
+                            <div class="vs-badge">VS.</div>
+                            <div class="slot" id="nfc-seed-5"></div>
+                        </div>
+                    </div>
+
+                    <!-- Divisional -->
+                    <div class="round-col">
+                        <div class="round-label">Divisional</div>
+
+                        <div class="matchup">
+                            <div class="slot empty" id="nfc-div-1" data-placeholder="#1 Seed"></div>
+                            <div class="vs-badge">VS.</div>
+                            <div class="slot empty" id="nfc-div-2"></div>
+                        </div>
+
+                        <div class="matchup">
+                            <div class="slot empty" id="nfc-div-3"></div>
+                            <div class="vs-badge">VS.</div>
+                            <div class="slot empty" id="nfc-div-4"></div>
+                        </div>
+                    </div>
+
+                    <!-- NFC Championship -->
+                    <div class="round-col">
+                        <div class="round-label">NFC Champ</div>
+
+                        <div class="matchup">
+                            <div class="slot empty" id="nfc-champ-1"></div>
+                            <div class="vs-badge">VS.</div>
+                            <div class="slot empty" id="nfc-champ-2"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 1st Round Bye -->
+                <div class="bye-section">
+                    <div class="bye-title">1ST ROUND BYE</div>
+                    <div class="bye-box">
+                        <span class="bye-seed">#1</span>
+                        <div class="slot" id="nfc-seed-1"></div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
