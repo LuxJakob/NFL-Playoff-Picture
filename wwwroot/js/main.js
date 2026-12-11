@@ -61,7 +61,6 @@ function createTeamCell(team) {
 }
 
 function renderPlayoffBracket(confPrefix, sortedTeams) {
-    // Seeds 1 through 7 make the playoffs
     for (let seed = 1; seed <= 7; seed++) {
         const slot = document.getElementById(`${confPrefix}-seed-${seed}`);
         const team = sortedTeams.find(t => t.playoffseed === seed);
@@ -76,10 +75,7 @@ function renderPlayoffBracket(confPrefix, sortedTeams) {
         img.alt = team.displayName;
         img.title = `#${team.playoffseed} ${team.displayName}`;
 
-        // Seed #1 already displays "#1" next to its bye box
-        if (seed !== 1) {
-            slot.appendChild(seedTag);
-        }
+        slot.appendChild(seedTag);
         slot.appendChild(img);
     }
 }

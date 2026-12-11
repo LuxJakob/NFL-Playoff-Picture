@@ -197,33 +197,6 @@ body {
     box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
 }
 
-/* 1st Round Bye Section */
-.bye-section {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 0.4rem;
-    margin-top: 0.5rem;
-}
-
-.bye-title {
-    font-size: 0.85rem;
-    font-weight: 800;
-    letter-spacing: 0.1em;
-}
-
-.bye-box {
-    display: flex;
-    align-items: center;
-    gap: 0.6rem;
-    width: 140px;
-}
-
-.bye-seed {
-    font-size: 1.2rem;
-    font-weight: 900;
-}
-
 /* Super Bowl Center Column */
 .superbowl-col {
     display: flex;
