@@ -2,14 +2,14 @@
   "teams": [
     {
       "conferenceName": "American Football Conference",
-      "displayName": "Tennessee Titans",
-      "abbreviation": "TEN",
+      "displayName": "Los Angeles Chargers",
+      "abbreviation": "LAC",
       "playoffseed": 14
     },
     {
       "conferenceName": "American Football Conference",
-      "displayName": "Los Angeles Chargers",
-      "abbreviation": "LAC",
+      "displayName": "Tennessee Titans",
+      "abbreviation": "TEN",
       "playoffseed": 15
     },
     {
@@ -32,6 +32,12 @@
     },
     {
       "conferenceName": "American Football Conference",
+      "displayName": "Cincinnati Bengals",
+      "abbreviation": "CIN",
+      "playoffseed": 3
+    },
+    {
+      "conferenceName": "American Football Conference",
       "displayName": "Kansas City Chiefs",
       "abbreviation": "KC",
       "playoffseed": 5
@@ -40,18 +46,12 @@
       "conferenceName": "American Football Conference",
       "displayName": "Jacksonville Jaguars",
       "abbreviation": "JAX",
-      "playoffseed": 3
+      "playoffseed": 4
     },
     {
       "conferenceName": "American Football Conference",
       "displayName": "Pittsburgh Steelers",
       "abbreviation": "PIT",
-      "playoffseed": 4
-    },
-    {
-      "conferenceName": "American Football Conference",
-      "displayName": "Cincinnati Bengals",
-      "abbreviation": "CIN",
       "playoffseed": 6
     },
     {
@@ -98,86 +98,14 @@
     },
     {
       "conferenceName": "National Football Conference",
-      "displayName": "Arizona Cardinals",
-      "abbreviation": "ARI",
-      "playoffseed": 14
-    },
-    {
-      "conferenceName": "National Football Conference",
       "displayName": "San Francisco 49ers",
       "abbreviation": "SF",
       "playoffseed": 1
     },
     {
       "conferenceName": "National Football Conference",
-      "displayName": "Chicago Bears",
-      "abbreviation": "CHI",
-      "playoffseed": 2
-    },
-    {
-      "conferenceName": "National Football Conference",
-      "displayName": "Minnesota Vikings",
-      "abbreviation": "MIN",
-      "playoffseed": 5
-    },
-    {
-      "conferenceName": "National Football Conference",
-      "displayName": "Detroit Lions",
-      "abbreviation": "DET",
-      "playoffseed": 6
-    },
-    {
-      "conferenceName": "National Football Conference",
-      "displayName": "New York Giants",
-      "abbreviation": "NYG",
-      "playoffseed": 3
-    },
-    {
-      "conferenceName": "National Football Conference",
-      "displayName": "Green Bay Packers",
-      "abbreviation": "GB",
-      "playoffseed": 7
-    },
-    {
-      "conferenceName": "National Football Conference",
-      "displayName": "Seattle Seahawks",
-      "abbreviation": "SEA",
-      "playoffseed": 8
-    },
-    {
-      "conferenceName": "National Football Conference",
-      "displayName": "Los Angeles Rams",
-      "abbreviation": "LAR",
-      "playoffseed": 9
-    },
-    {
-      "conferenceName": "National Football Conference",
-      "displayName": "Carolina Panthers",
-      "abbreviation": "CAR",
-      "playoffseed": 4
-    },
-    {
-      "conferenceName": "National Football Conference",
-      "displayName": "Washington Commanders",
-      "abbreviation": "WSH",
-      "playoffseed": 10
-    },
-    {
-      "conferenceName": "National Football Conference",
-      "displayName": "Dallas Cowboys",
-      "abbreviation": "DAL",
-      "playoffseed": 11
-    },
-    {
-      "conferenceName": "National Football Conference",
-      "displayName": "Tampa Bay Buccaneers",
-      "abbreviation": "TB",
-      "playoffseed": 12
-    },
-    {
-      "conferenceName": "National Football Conference",
-      "displayName": "Philadelphia Eagles",
-      "abbreviation": "PHI",
+      "displayName": "Arizona Cardinals",
+      "abbreviation": "ARI",
       "playoffseed": 13
     },
     {
@@ -191,6 +119,78 @@
       "displayName": "New Orleans Saints",
       "abbreviation": "NO",
       "playoffseed": 16
+    },
+    {
+      "conferenceName": "National Football Conference",
+      "displayName": "Chicago Bears",
+      "abbreviation": "CHI",
+      "playoffseed": 2
+    },
+    {
+      "conferenceName": "National Football Conference",
+      "displayName": "Detroit Lions",
+      "abbreviation": "DET",
+      "playoffseed": 5
+    },
+    {
+      "conferenceName": "National Football Conference",
+      "displayName": "Minnesota Vikings",
+      "abbreviation": "MIN",
+      "playoffseed": 6
+    },
+    {
+      "conferenceName": "National Football Conference",
+      "displayName": "Seattle Seahawks",
+      "abbreviation": "SEA",
+      "playoffseed": 7
+    },
+    {
+      "conferenceName": "National Football Conference",
+      "displayName": "New York Giants",
+      "abbreviation": "NYG",
+      "playoffseed": 3
+    },
+    {
+      "conferenceName": "National Football Conference",
+      "displayName": "Carolina Panthers",
+      "abbreviation": "CAR",
+      "playoffseed": 4
+    },
+    {
+      "conferenceName": "National Football Conference",
+      "displayName": "Los Angeles Rams",
+      "abbreviation": "LAR",
+      "playoffseed": 8
+    },
+    {
+      "conferenceName": "National Football Conference",
+      "displayName": "Green Bay Packers",
+      "abbreviation": "GB",
+      "playoffseed": 9
+    },
+    {
+      "conferenceName": "National Football Conference",
+      "displayName": "Washington Commanders",
+      "abbreviation": "WSH",
+      "playoffseed": 10
+    },
+    {
+      "conferenceName": "National Football Conference",
+      "displayName": "Tampa Bay Buccaneers",
+      "abbreviation": "TB",
+      "playoffseed": 11
+    },
+    {
+      "conferenceName": "National Football Conference",
+      "displayName": "Dallas Cowboys",
+      "abbreviation": "DAL",
+      "playoffseed": 12
+    },
+    {
+      "conferenceName": "National Football Conference",
+      "displayName": "Philadelphia Eagles",
+      "abbreviation": "PHI",
+      "playoffseed": 14
     }
   ]
 }
