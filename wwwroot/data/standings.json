@@ -32,9 +32,15 @@
     },
     {
       "conferenceName": "American Football Conference",
+      "displayName": "Jacksonville Jaguars",
+      "abbreviation": "JAX",
+      "playoffseed": 3
+    },
+    {
+      "conferenceName": "American Football Conference",
       "displayName": "Cincinnati Bengals",
       "abbreviation": "CIN",
-      "playoffseed": 3
+      "playoffseed": 4
     },
     {
       "conferenceName": "American Football Conference",
@@ -44,20 +50,14 @@
     },
     {
       "conferenceName": "American Football Conference",
-      "displayName": "Jacksonville Jaguars",
-      "abbreviation": "JAX",
-      "playoffseed": 4
+      "displayName": "Cleveland Browns",
+      "abbreviation": "CLE",
+      "playoffseed": 6
     },
     {
       "conferenceName": "American Football Conference",
       "displayName": "Pittsburgh Steelers",
       "abbreviation": "PIT",
-      "playoffseed": 6
-    },
-    {
-      "conferenceName": "American Football Conference",
-      "displayName": "Cleveland Browns",
-      "abbreviation": "CLE",
       "playoffseed": 7
     },
     {
