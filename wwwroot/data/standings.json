@@ -2,14 +2,14 @@
   "teams": [
     {
       "conferenceName": "American Football Conference",
-      "displayName": "Los Angeles Chargers",
-      "abbreviation": "LAC",
+      "displayName": "Tennessee Titans",
+      "abbreviation": "TEN",
       "playoffseed": 14
     },
     {
       "conferenceName": "American Football Conference",
-      "displayName": "Tennessee Titans",
-      "abbreviation": "TEN",
+      "displayName": "Los Angeles Chargers",
+      "abbreviation": "LAC",
       "playoffseed": 15
     },
     {
