@@ -2,6 +2,12 @@
   "teams": [
     {
       "conferenceName": "American Football Conference",
+      "displayName": "Buffalo Bills",
+      "abbreviation": "BUF",
+      "playoffseed": 1
+    },
+    {
+      "conferenceName": "American Football Conference",
       "displayName": "Tennessee Titans",
       "abbreviation": "TEN",
       "playoffseed": 14
@@ -17,12 +23,6 @@
       "displayName": "Miami Dolphins",
       "abbreviation": "MIA",
       "playoffseed": 16
-    },
-    {
-      "conferenceName": "American Football Conference",
-      "displayName": "Buffalo Bills",
-      "abbreviation": "BUF",
-      "playoffseed": 1
     },
     {
       "conferenceName": "American Football Conference",
@@ -110,6 +110,12 @@
     },
     {
       "conferenceName": "National Football Conference",
+      "displayName": "Philadelphia Eagles",
+      "abbreviation": "PHI",
+      "playoffseed": 14
+    },
+    {
+      "conferenceName": "National Football Conference",
       "displayName": "Atlanta Falcons",
       "abbreviation": "ATL",
       "playoffseed": 15
@@ -185,12 +191,6 @@
       "displayName": "Dallas Cowboys",
       "abbreviation": "DAL",
       "playoffseed": 12
-    },
-    {
-      "conferenceName": "National Football Conference",
-      "displayName": "Philadelphia Eagles",
-      "abbreviation": "PHI",
-      "playoffseed": 14
     }
   ]
 }
