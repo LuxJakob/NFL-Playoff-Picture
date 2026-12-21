@@ -8,6 +8,24 @@
     },
     {
       "conferenceName": "American Football Conference",
+      "displayName": "Jacksonville Jaguars",
+      "abbreviation": "JAX",
+      "playoffseed": 3
+    },
+    {
+      "conferenceName": "American Football Conference",
+      "displayName": "Baltimore Ravens",
+      "abbreviation": "BAL",
+      "playoffseed": 12
+    },
+    {
+      "conferenceName": "American Football Conference",
+      "displayName": "Indianapolis Colts",
+      "abbreviation": "IND",
+      "playoffseed": 13
+    },
+    {
+      "conferenceName": "American Football Conference",
       "displayName": "Tennessee Titans",
       "abbreviation": "TEN",
       "playoffseed": 14
@@ -32,9 +50,9 @@
     },
     {
       "conferenceName": "American Football Conference",
-      "displayName": "Jacksonville Jaguars",
-      "abbreviation": "JAX",
-      "playoffseed": 3
+      "displayName": "Kansas City Chiefs",
+      "abbreviation": "KC",
+      "playoffseed": 5
     },
     {
       "conferenceName": "American Football Conference",
@@ -44,20 +62,14 @@
     },
     {
       "conferenceName": "American Football Conference",
-      "displayName": "Kansas City Chiefs",
-      "abbreviation": "KC",
-      "playoffseed": 5
+      "displayName": "Pittsburgh Steelers",
+      "abbreviation": "PIT",
+      "playoffseed": 6
     },
     {
       "conferenceName": "American Football Conference",
       "displayName": "Cleveland Browns",
       "abbreviation": "CLE",
-      "playoffseed": 6
-    },
-    {
-      "conferenceName": "American Football Conference",
-      "displayName": "Pittsburgh Steelers",
-      "abbreviation": "PIT",
       "playoffseed": 7
     },
     {
@@ -85,18 +97,6 @@
       "playoffseed": 11
     },
     {
-      "conferenceName": "American Football Conference",
-      "displayName": "Baltimore Ravens",
-      "abbreviation": "BAL",
-      "playoffseed": 12
-    },
-    {
-      "conferenceName": "American Football Conference",
-      "displayName": "Indianapolis Colts",
-      "abbreviation": "IND",
-      "playoffseed": 13
-    },
-    {
       "conferenceName": "National Football Conference",
       "displayName": "San Francisco 49ers",
       "abbreviation": "SF",
@@ -104,26 +104,44 @@
     },
     {
       "conferenceName": "National Football Conference",
-      "displayName": "Arizona Cardinals",
-      "abbreviation": "ARI",
-      "playoffseed": 13
+      "displayName": "Carolina Panthers",
+      "abbreviation": "CAR",
+      "playoffseed": 4
     },
     {
       "conferenceName": "National Football Conference",
-      "displayName": "Philadelphia Eagles",
-      "abbreviation": "PHI",
-      "playoffseed": 14
+      "displayName": "Tampa Bay Buccaneers",
+      "abbreviation": "TB",
+      "playoffseed": 11
+    },
+    {
+      "conferenceName": "National Football Conference",
+      "displayName": "Dallas Cowboys",
+      "abbreviation": "DAL",
+      "playoffseed": 12
     },
     {
       "conferenceName": "National Football Conference",
       "displayName": "Atlanta Falcons",
       "abbreviation": "ATL",
-      "playoffseed": 15
+      "playoffseed": 13
+    },
+    {
+      "conferenceName": "National Football Conference",
+      "displayName": "Arizona Cardinals",
+      "abbreviation": "ARI",
+      "playoffseed": 14
     },
     {
       "conferenceName": "National Football Conference",
       "displayName": "New Orleans Saints",
       "abbreviation": "NO",
+      "playoffseed": 15
+    },
+    {
+      "conferenceName": "National Football Conference",
+      "displayName": "Philadelphia Eagles",
+      "abbreviation": "PHI",
       "playoffseed": 16
     },
     {
@@ -158,12 +176,6 @@
     },
     {
       "conferenceName": "National Football Conference",
-      "displayName": "Carolina Panthers",
-      "abbreviation": "CAR",
-      "playoffseed": 4
-    },
-    {
-      "conferenceName": "National Football Conference",
       "displayName": "Los Angeles Rams",
       "abbreviation": "LAR",
       "playoffseed": 8
@@ -179,18 +191,6 @@
       "displayName": "Washington Commanders",
       "abbreviation": "WSH",
       "playoffseed": 10
-    },
-    {
-      "conferenceName": "National Football Conference",
-      "displayName": "Tampa Bay Buccaneers",
-      "abbreviation": "TB",
-      "playoffseed": 11
-    },
-    {
-      "conferenceName": "National Football Conference",
-      "displayName": "Dallas Cowboys",
-      "abbreviation": "DAL",
-      "playoffseed": 12
     }
   ]
 }
