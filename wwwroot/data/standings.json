@@ -14,6 +14,24 @@
     },
     {
       "conferenceName": "American Football Conference",
+      "displayName": "Houston Texans",
+      "abbreviation": "HOU",
+      "playoffseed": 9
+    },
+    {
+      "conferenceName": "American Football Conference",
+      "displayName": "Las Vegas Raiders",
+      "abbreviation": "LV",
+      "playoffseed": 10
+    },
+    {
+      "conferenceName": "American Football Conference",
+      "displayName": "New York Jets",
+      "abbreviation": "NYJ",
+      "playoffseed": 11
+    },
+    {
+      "conferenceName": "American Football Conference",
       "displayName": "Baltimore Ravens",
       "abbreviation": "BAL",
       "playoffseed": 12
@@ -50,15 +68,15 @@
     },
     {
       "conferenceName": "American Football Conference",
-      "displayName": "Kansas City Chiefs",
-      "abbreviation": "KC",
-      "playoffseed": 5
-    },
-    {
-      "conferenceName": "American Football Conference",
       "displayName": "Cincinnati Bengals",
       "abbreviation": "CIN",
       "playoffseed": 4
+    },
+    {
+      "conferenceName": "American Football Conference",
+      "displayName": "Kansas City Chiefs",
+      "abbreviation": "KC",
+      "playoffseed": 5
     },
     {
       "conferenceName": "American Football Conference",
@@ -68,33 +86,15 @@
     },
     {
       "conferenceName": "American Football Conference",
-      "displayName": "Cleveland Browns",
-      "abbreviation": "CLE",
+      "displayName": "New England Patriots",
+      "abbreviation": "NE",
       "playoffseed": 7
     },
     {
       "conferenceName": "American Football Conference",
-      "displayName": "New England Patriots",
-      "abbreviation": "NE",
+      "displayName": "Cleveland Browns",
+      "abbreviation": "CLE",
       "playoffseed": 8
-    },
-    {
-      "conferenceName": "American Football Conference",
-      "displayName": "Houston Texans",
-      "abbreviation": "HOU",
-      "playoffseed": 9
-    },
-    {
-      "conferenceName": "American Football Conference",
-      "displayName": "Las Vegas Raiders",
-      "abbreviation": "LV",
-      "playoffseed": 10
-    },
-    {
-      "conferenceName": "American Football Conference",
-      "displayName": "New York Jets",
-      "abbreviation": "NYJ",
-      "playoffseed": 11
     },
     {
       "conferenceName": "National Football Conference",
