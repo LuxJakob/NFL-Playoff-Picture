@@ -110,6 +110,18 @@
     },
     {
       "conferenceName": "National Football Conference",
+      "displayName": "Chicago Bears",
+      "abbreviation": "CHI",
+      "playoffseed": 2
+    },
+    {
+      "conferenceName": "National Football Conference",
+      "displayName": "Detroit Lions",
+      "abbreviation": "DET",
+      "playoffseed": 5
+    },
+    {
+      "conferenceName": "National Football Conference",
       "displayName": "Tampa Bay Buccaneers",
       "abbreviation": "TB",
       "playoffseed": 11
@@ -143,18 +155,6 @@
       "displayName": "Philadelphia Eagles",
       "abbreviation": "PHI",
       "playoffseed": 16
-    },
-    {
-      "conferenceName": "National Football Conference",
-      "displayName": "Chicago Bears",
-      "abbreviation": "CHI",
-      "playoffseed": 2
-    },
-    {
-      "conferenceName": "National Football Conference",
-      "displayName": "Detroit Lions",
-      "abbreviation": "DET",
-      "playoffseed": 5
     },
     {
       "conferenceName": "National Football Conference",
